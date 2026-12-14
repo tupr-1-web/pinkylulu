@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="projects">
+<div id="navbar"></div>
+
+<main class="max-w-6xl mx-auto px-4 mt-10">
+  <h1 class="h2">ผลงานและโครงงาน</h1>
+  <div class="flex flex-wrap gap-2 mb-8">
+    <button class="fbtn on" data-filter="all">ทั้งหมด</button>
+    <button class="fbtn" data-filter="academic">วิชาการ</button>
+    <button class="fbtn" data-filter="creative">กิจกรรม/สร้างสรรค์</button>
+  </div>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="card proj" data-cat="academic" data-title="ระบบกรองน้ำจากวัสดุธรรมชาติ" data-desc="ออกแบบและทดลองเครื่องกรองน้ำจากถ่านกัมมันต์ ทราย และกาบมะพร้าว เปรียบเทียบค่าความขุ่นก่อนและหลังกรอง 30 ครั้ง ได้รางวัลเหรียญทองระดับเขตพื้นที่">
+      <!-- เปลี่ยนเป็นรูปปกผลงานที่ 1: images/project1.jpg -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=70" alt="ระบบกรองน้ำ" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-semibold text-[#12284c]">ระบบกรองน้ำจากวัสดุธรรมชาติ</h3><p class="text-sm text-slate-500 mb-3">วิชาการ · วิทยาศาสตร์</p><button data-open class="btn2 !py-1.5 text-sm">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card proj" data-cat="academic" data-title="แอปจัดการขยะในโรงเรียน" data-desc="เว็บแอปที่ให้นักเรียนบันทึกปริมาณขยะแยกประเภทรายห้อง พร้อมแดชบอร์ดสรุปรายสัปดาห์ ใช้งานจริงในโรงเรียน 12 ห้องเรียน ด้วย HTML, JavaScript และ Firebase">
+      <!-- เปลี่ยนเป็นรูปปกผลงานที่ 2: images/project2.jpg -->
+      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=70" alt="แอปจัดการขยะ" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-semibold text-[#12284c]">แอปจัดการขยะในโรงเรียน</h3><p class="text-sm text-slate-500 mb-3">วิชาการ · เทคโนโลยี</p><button data-open class="btn2 !py-1.5 text-sm">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card proj" data-cat="academic" data-title="วิเคราะห์ข้อมูลฝุ่น PM2.5" data-desc="รวบรวมข้อมูลเปิดย้อนหลัง 2 ปี วิเคราะห์ด้วย Python และสรุปแนวโน้มรายเดือนในกรุงเทพฯ พร้อมข้อเสนอแนะการใช้ชีวิตช่วงฝุ่นสูง">
+      <!-- เปลี่ยนเป็นรูปปกผลงานที่ 3: images/project3.jpg -->
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="วิเคราะห์ข้อมูลฝุ่น" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-semibold text-[#12284c]">วิเคราะห์ข้อมูลฝุ่น PM2.5</h3><p class="text-sm text-slate-500 mb-3">วิชาการ · ข้อมูล</p><button data-open class="btn2 !py-1.5 text-sm">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card proj" data-cat="creative" data-title="หนังสือเล่มเล็ก: เรื่องเล่าชุมชน" data-desc="สัมภาษณ์ผู้สูงอายุในชุมชน 10 ท่าน เรียบเรียงเป็นหนังสือเล่มเล็ก 40 หน้า และจัดพิมพ์แจกในงานวันผู้สูงอายุของชุมชน">
+      <!-- เปลี่ยนเป็นรูปปกผลงานที่ 4: images/project4.jpg -->
+      <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="หนังสือเรื่องเล่าชุมชน" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-semibold text-[#12284c]">หนังสือเล่มเล็ก: เรื่องเล่าชุมชน</h3><p class="text-sm text-slate-500 mb-3">สร้างสรรค์ · งานเขียน</p><button data-open class="btn2 !py-1.5 text-sm">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card proj" data-cat="creative" data-title="ค่ายสร้างสรรค์น้องใหม่" data-desc="ประธานฝ่ายกิจกรรมของค่ายต้อนรับน้อง ม.4 วางแผนกิจกรรม 3 วัน บริหารทีมงาน 25 คน และมีผู้เข้าร่วมกว่า 200 คน">
+      <!-- เปลี่ยนเป็นรูปปกผลงานที่ 5: images/project5.jpg -->
+      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="ค่ายสร้างสรรค์" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-semibold text-[#12284c]">ค่ายสร้างสรรค์น้องใหม่</h3><p class="text-sm text-slate-500 mb-3">กิจกรรม · ภาวะผู้นำ</p><button data-open class="btn2 !py-1.5 text-sm">ดูรายละเอียด</button></div>
+    </article>
+    <article class="card proj" data-cat="creative" data-title="ออกแบบโปสเตอร์รณรงค์ลดโลกร้อน" data-desc="ออกแบบชุดโปสเตอร์ 3 แบบด้วย Canva และ Figma ติดตั้งทั่วโรงเรียน ร่วมกับโครงการลดขยะพลาสติก">
+      <!-- เปลี่ยนเป็นรูปปกผลงานที่ 6: images/project6.jpg -->
+      <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=70" alt="โปสเตอร์รณรงค์" class="w-full aspect-video object-cover">
+      <div class="p-4"><h3 class="font-semibold text-[#12284c]">ออกแบบโปสเตอร์รณรงค์ลดโลกร้อน</h3><p class="text-sm text-slate-500 mb-3">สร้างสรรค์ · ออกแบบ</p><button data-open class="btn2 !py-1.5 text-sm">ดูรายละเอียด</button></div>
+    </article>
+  </div>
+</main>
+
+<div id="footer"></div>
+<script src="main.js"></script>
+</body>
+</html>

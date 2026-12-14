@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="contact">
+<div id="navbar"></div>
+
+<main class="max-w-6xl mx-auto px-4 mt-10 grid md:grid-cols-2 gap-10">
+  <section>
+    <h1 class="h2">ช่องทางติดต่อ</h1>
+    <ul class="space-y-3 text-slate-700">
+      <li>✉️ อีเมล: nattida.jaidee@example.com</li>
+      <li>📞 โทรศัพท์: 081-234-5678</li>
+      <li>💬 Line ID: @nattida.fa</li>
+      <li>📷 Instagram: @nattida.fa</li>
+    </ul>
+    <div class="mt-6 text-center card p-5 w-52">
+      <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png (ตัวอย่างนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash) -->
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://line.me/ti/p/~nattida.fa" alt="QR Code Line" class="w-full aspect-square object-cover">
+      <p class="text-sm text-slate-500 mt-2">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="h2">ส่งข้อความถึงฉัน</h2>
+    <form id="cform" class="space-y-4">
+      <div><label for="n" class="block text-sm mb-1">ชื่อ</label><input id="n" required class="w-full border border-slate-300 rounded-lg px-3 py-2"></div>
+      <div><label for="e" class="block text-sm mb-1">อีเมล</label><input id="e" type="email" required class="w-full border border-slate-300 rounded-lg px-3 py-2"></div>
+      <div><label for="m" class="block text-sm mb-1">ข้อความ</label><textarea id="m" rows="5" required class="w-full border border-slate-300 rounded-lg px-3 py-2"></textarea></div>
+      <button class="btn" type="submit">ส่งข้อความ</button>
+      <p id="cmsg" class="text-green-700 text-sm" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<div id="footer"></div>
+<script src="main.js"></script>
+</body>
+</html>
